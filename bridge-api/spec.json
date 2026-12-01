@@ -1283,6 +1283,7 @@
           },
           "error-description": {
             "type": "string",
+            "description": "\"Invalid BLE response\" (without error-code) means the device's reply could not be parsed.",
             "examples": [
               "BLE API error"
             ]
